@@ -1,0 +1,8 @@
+{
+  "name": "TalentFlow",
+  "description": "Executive recruitment portal for managing talent flows, interviews, and candidate evaluations with intelligent analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
